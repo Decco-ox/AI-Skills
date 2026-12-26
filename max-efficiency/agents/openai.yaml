@@ -1,0 +1,4 @@
+interface:
+  display_name: "Max Efficiency"
+  short_description: "Reduce AI and tool overhead while preserving quality"
+  default_prompt: "Use $max-efficiency to complete this task with minimal overhead while preserving essential verification."
