@@ -41,3 +41,7 @@ You can also invoke either skill individually. Use the amount of planning and ve
 - Stop when the requested work and its checks are complete, not when a budget is exhausted.
 
 These are instruction-based skills, not executables, model upgrades or guarantees of measured usage savings. They require no scripts, dependencies or credentials of their own.
+
+## Feedback
+
+If you try these skills, I'd love to hear what worked and what didn't. Please [share your feedback in GitHub Issues](https://github.com/Decco-ox/AI-Skills/issues/new). Include the model, task, which skill(s) you used, and how the result compared with your usual workflow. Measured time, token usage or verification results are especially helpful, but informal feedback is welcome too. Please omit private prompts, credentials and project data.
