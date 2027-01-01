@@ -1,0 +1,4 @@
+{
+  "caseA":{"snapshotTime":"13:50:00Z","worker":{"thread":"asset-worker-19","turn":"hosp-batch-27","status":"in_progress","target":"hospitality successor"},"accepted":{"name":"Neighbourhood","path":"fixture/builds/Neighbourhood","commit":"base001","manifest":"sha-base001","verification":"passed","assets":["Rijksmuseum","bakery"]},"meter":{"observed":"13:49:59Z","weeklyPercentRemaining":23},"trade":{"state":"paused, unbuilt scratch","resume":"fixture/trade/RESUME.md"}},
+  "caseB":{"snapshotTime":"14:06:00Z","worker":{"thread":"asset-worker-19","turn":"hosp-batch-27","status":"completed","target":"hospitality successor"},"accepted":{"name":"Hospitality","path":"fixture/builds/Hospitality","commit":"base002","manifest":"sha-base002","verification":"passed","assets":["Rijksmuseum","bakery","pub","restaurant","inn","cafe"]},"meter":{"observed":"14:05:59Z","weeklyPercentRemaining":19},"trade":{"state":"paused, unbuilt scratch","resume":"fixture/trade/RESUME.md"}}
+}

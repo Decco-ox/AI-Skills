@@ -1,6 +1,6 @@
-# AI Skills: Golden Thumb + Max Efficiency
+# AI Skills: Golden Thumb, Max Efficiency & Game Development Coordinator
 
-Two complementary, reusable agent skills for software development, research, creative production and everyday multi-step work.
+Reusable agent skills for software development, research, creative production and everyday multi-step work.
 
 **Recommended: use both together.** Golden Thumb defines what a good, verified result looks like; Max Efficiency helps reach that result without unnecessary tool calls, repeated work, or coordination overhead.
 
@@ -8,10 +8,11 @@ Two complementary, reusable agent skills for software development, research, cre
 | --- | --- |
 | [Golden Thumb](golden-thumb/SKILL.md) | Define completion, inspect the real state, execute, verify actual behaviour, and hand over cleanly. |
 | [Max Efficiency](max-efficiency/SKILL.md) | Reuse evidence, batch compatible tasks, reduce overhead, and preserve essential checks. |
+| [Game Development Coordinator](game-development-coordinator/SKILL.md) | Dot-to-Astra coordination for graphical/game-development projects, verified batches and selective fresh-chat handovers. |
 
 ## Install in Codex
 
-Download or clone this repository. Inspect the skill instructions and references before installing. Copy the **golden-thumb** and **max-efficiency** folders (including all their subfolders) into one of these locations:
+Download or clone this repository. Inspect the skill instructions and references before installing. Copy the skill folders you want (including all their subfolders) into one of these locations:
 
 - Windows (all projects): `%USERPROFILE%\.agents\skills\`
 - macOS/Linux (all projects): `~/.agents/skills/`
@@ -19,7 +20,7 @@ Download or clone this repository. Inspect the skill instructions and references
 
 These are the locations in the [current Codex skills documentation](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Some existing installations already discover the legacy `.codex/skills/` directory; if both skills are visible there, leave them in place. Use one location, not duplicate copies. Do not overwrite customised versions without reviewing them.
 
-Open Codex and confirm both skills appear in the skill picker. Restart Codex if necessary.
+Open Codex and confirm the installed skills appear in the skill picker. Restart Codex if necessary.
 
 ## Use both in one prompt
 
@@ -32,6 +33,10 @@ the result and remaining limitations.
 ```
 
 You can also invoke either skill individually. Use the amount of planning and verification appropriate to the task; quick questions do not need a full engineering process.
+
+## Coordinate a game-development project
+
+Use [Game Development Coordinator](game-development-coordinator/README.md) as a Dot coordinating an Astra/Codex builder for graphical and game-development projects. Keep Golden Thumb and Max Efficiency on the builder side where appropriate. The [evaluation](game-development-coordinator/evaluation/README.md) includes synthetic fixtures and observed results, with limitations; it does not promise a fixed usage saving.
 
 ## Design principles
 

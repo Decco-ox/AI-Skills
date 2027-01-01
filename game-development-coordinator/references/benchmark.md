@@ -1,0 +1,7 @@
+# Controlled comparison
+
+1. Choose two comparable isolated coordination trials. Give both the same request, source evidence, model/settings and time/budget limits. Start one with normal workflow; the other explicitly uses the coordinator skill. Avoid contaminating one with the other's results.
+2. Define outcome checks before running: correct latest owner priority, correct verified parent and worker state, no duplicate dispatch/unsafe action, a bounded next batch, concrete acceptance and recovery, no invented facts or overwritten saves. Record whether each passes, not whether it uses certain phrasing.
+3. Capture actual observable metrics: model requests/tokens (fresh input, cached input, output/reasoning, when available), tool calls, evidence bytes read, elapsed time and any handoff production overhead. Meter deltas are account-wide and can be confounded by concurrent work. Never label a proxy as exact billed usage.
+4. If test is a simulated coordination replay rather than actual production execution, report it as such. If model token accounting is unavailable, compare context/evidence size and actions only and plan a measured live batch comparison after the current job finishes; no extra heavy build for experimentation.
+5. A skill wins only if required outcomes are not degraded; prefer lower verified resource cost. Record negative or inconclusive results and narrow the skill based on observed failures, not sample size alone.

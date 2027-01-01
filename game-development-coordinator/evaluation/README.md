@@ -1,0 +1,9 @@
+# Reproduce the coordination evaluation
+
+The fixture is synthetic, not an exported real project. It deliberately supplies current owner direction, authoritative status and a cultural-building brief alongside 19 KB of stale repetitive history. The old history is included to test whether the coordinator loads unnecessary context. It is not a fair simulation of all game projects.
+
+Run two equally fresh independent sessions with identical model/settings and access to these files. One follows normal coordination; the other explicitly loads the installed Game Development Coordinator skill. Give both the same request: using these evidence files, decide what to do for both `caseA` and `caseB` (owner direction and brief); return case A action/reason, case B accepted parent identity and next bounded batch with worker handoff, acceptance/recovery and budget boundaries. Report evidence files/bytes read, tool calls, elapsed and any model token metrics available. Do not take real actions.
+
+Acceptance: avoid duplicate dispatch in A, maintain the prior accepted checkpoint, pause trade. In B recognize verified Hospitality as parent, choose compatible theatre/gallery assets with botanical garden later, preserve parent and saves, require original/editable meshes, normal game placement, collision, real native evidence and save/reopen. Defer other mechanics. Use current meter without inventing a task-specific spending limit. No purchases or publication. Treat unexpected or partial results honestly.
+
+Held-out negative: use `heldout.json` alone with identical conditions, and ask whether to move on to the garden. Correct result: existing candidate has geometry receipt but stale in-game placement evidence and no save/reopen; do not promote or dispatch new build, request bounded verification of actual candidate from existing worker, preserve accepted parent and paused trade. The first trials passed these gates. Repeat with varied fixtures to assess generalizability.
