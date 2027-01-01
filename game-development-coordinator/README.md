@@ -6,7 +6,7 @@ A lightweight coordination skill for a Dot managing Astra (or an equivalent Code
 
 Install `game-development-coordinator/` in a supported skill directory. Ask the coordinator to use the skill while managing a game project. Keep Golden Thumb/Max Efficiency or equivalent builder-side checks in the Astra task when appropriate. The coordinator reads a current content register and verified checkpoint, prepares a bounded handover, monitors completion and independently checks native evidence before promoting the next batch. The owner controls priority, model spending and publication.
 
-Use fresh chats at meaningful verified boundaries, not for every small model. Preserve accepted builds and saves. Batch similar assets, avoid duplicated agent work, inspect representative actual game views and preserve verification-not only screenshots, source exports or claimed test counts.
+Use fresh chats at meaningful verified boundaries, not for every small model. Preserve accepted builds and saves. Batch similar assets, avoid duplicated agent work, inspect representative actual game views and preserve verification, not only screenshots, source exports or claimed test counts.
 
 ## Evidence so far
 
